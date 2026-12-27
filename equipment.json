@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Digital oscilloscope",
+  "serial": "SAMPLE-OSC-001",
+  "state": "good",
+  "next": "",
+  "note": "",
+  "photo": ""
+ },
+ {
+  "name": "Function generator",
+  "serial": "SAMPLE-FG-001",
+  "state": "good",
+  "next": "",
+  "note": "",
+  "photo": ""
+ },
+ {
+  "name": "Digital multimeter",
+  "serial": "SAMPLE-DMM-001",
+  "state": "good",
+  "next": "",
+  "note": "",
+  "photo": ""
+ },
+ {
+  "name": "DC power supply",
+  "serial": "SAMPLE-PSU-001",
+  "state": "bad",
+  "next": "",
+  "note": "Sample fault: no output",
+  "photo": ""
+ },
+ {
+  "name": "LCR meter",
+  "serial": "SAMPLE-LCR-001",
+  "state": "good",
+  "next": "",
+  "note": "",
+  "photo": ""
+ },
+ {
+  "name": "Soldering station",
+  "serial": "SAMPLE-SOL-001",
+  "state": "bad",
+  "next": "",
+  "note": "Sample fault: tip does not heat",
+  "photo": ""
+ }
+]
